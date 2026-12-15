@@ -1,0 +1,16 @@
+{
+  "dataset": "ucf101",
+  "split_dir": "../../TAMT/filelist/ucf101-molo",
+  "source_checkpoint": "../../TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+  "data_format": "video",
+  "path_map": [
+    {
+      "from": "/home/wyll/DeepBDC/filelist/ucf101/UCF101/UCF-101",
+      "to": "../data_indexes/ucf101"
+    }
+  ],
+  "epochs": 25, "train_episodes": 300, "val_episodes": 150,
+  "test_episodes": 2000, "test_repeats": 1,
+  "query": 12, "lr": 0.001,
+  "encoder": {"grad_checkpointing": true}
+}

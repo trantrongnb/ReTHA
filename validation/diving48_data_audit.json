@@ -1,0 +1,29 @@
+{
+  "base": {
+    "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/base.json",
+    "sha256": "ac7c9a9a154a7719c596a126729ce4ea3327d71313cc8f202634a18f10767a92",
+    "data_format": "video",
+    "classes": 36,
+    "videos": 13478,
+    "min_videos_per_class": 50,
+    "missing_files": 0
+  },
+  "val": {
+    "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/val.json",
+    "sha256": "cf3d3a4ba03f73f0a6416237fbeecabb698ffde589f935bbe02203d0a284bae6",
+    "data_format": "video",
+    "classes": 6,
+    "videos": 1632,
+    "min_videos_per_class": 67,
+    "missing_files": 0
+  },
+  "novel": {
+    "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/novel.json",
+    "sha256": "e14bf4e98d41ff3d11934d00235bb3b94b2a5e039453eecaf8acd5608207a08f",
+    "data_format": "video",
+    "classes": 6,
+    "videos": 2929,
+    "min_videos_per_class": 65,
+    "missing_files": 0
+  }
+}

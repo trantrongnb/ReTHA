@@ -1,0 +1,10 @@
+{
+  "dataset": "Rareact2",
+  "split_dir": "../../TAMT/filelist/rareact_cut",
+  "source_checkpoint": "../../TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+  "path_map": [],
+  "epochs": 40, "train_episodes": 600, "val_episodes": 500,
+  "test_episodes": 500, "test_repeats": 5,
+  "query": 1, "lr": 0.000001,
+  "encoder": {"grad_checkpointing": true}
+}

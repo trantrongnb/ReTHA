@@ -1,0 +1,7 @@
+{
+  "root": "/home/iec/disk2/TrongTV/ICCV/data/HMDB51",
+  "files_checked": 129093,
+  "check": "PIL.Image.verify (file integrity, not full pixel decode)",
+  "errors": [],
+  "seconds": 30.97807810269296
+}

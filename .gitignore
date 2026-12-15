@@ -1,0 +1,30 @@
+__pycache__/
+.pytest_cache/
+runs/
+data_indexes/
+
+# Local datasets and downloaded artifacts
+/data/
+/dataset/
+/datasets/
+/weights/
+/checkpoints/
+/pretrained/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Large downloaded data files
+*.bin
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz

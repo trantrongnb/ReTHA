@@ -1,0 +1,11 @@
+{
+  "dataset": "hmdb51",
+  "split_dir": "../../TAMT/filelist/hmdb51-molo",
+  "source_checkpoint": "../../TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+  "data_format": "video",
+  "path_map": [],
+  "epochs": 30, "train_episodes": 600, "val_episodes": 300,
+  "test_episodes": 2000, "test_repeats": 5,
+  "query": 12, "lr": 0.001,
+  "encoder": {"grad_checkpointing": true}
+}

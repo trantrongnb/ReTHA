@@ -1,0 +1,340 @@
+{
+  "smoke_only": true,
+  "data_format": "frames",
+  "dataset": "hmdb51",
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "python": "/home/iec/disk2/TrongTV/miniconda3/envs/manta/bin/python",
+  "splits": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/base.json",
+      "sha256": "d8d9658270bea073371f764cbaadbf6ba12eaad5db864f94f373ef89d650d96c",
+      "data_format": "frames",
+      "classes": 31,
+      "videos": 4280,
+      "min_videos_per_class": 102,
+      "missing_files": 0
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/val.json",
+      "sha256": "382c0a60ac11bbb5c20085a211a5415690f53a15f25754a6bf0235dcde9a70f3",
+      "data_format": "frames",
+      "classes": 10,
+      "videos": 1194,
+      "min_videos_per_class": 102,
+      "missing_files": 0
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/novel.json",
+      "sha256": "aa9bdacad8e3d87754f0e3f2d546fd6a85318e6f9ab2acb0bcc00acedbac015d",
+      "data_format": "frames",
+      "classes": 10,
+      "videos": 1292,
+      "min_videos_per_class": 103,
+      "missing_files": 0
+    }
+  },
+  "results": [
+    {
+      "shot": 1,
+      "config": {
+        "dataset": "hmdb51",
+        "shot": 1,
+        "ways": 5,
+        "query": 12,
+        "seed": 1,
+        "epochs": 1,
+        "train_episodes": 1,
+        "val_episodes": 1,
+        "test_episodes": 1,
+        "test_repeats": 1,
+        "lr": 0.001,
+        "weight_decay": 0.0005,
+        "scheduler_tmax": 80,
+        "eta_min": 1e-07,
+        "save_freq": 10,
+        "workers": 4,
+        "query_chunk": 4,
+        "amp": "none",
+        "mode": "full",
+        "path_map": [],
+        "data_format": "frames",
+        "frame_root": "/home/iec/disk2/TrongTV/ICCV/data/HMDB51",
+        "encoder": {
+          "image_size": 112,
+          "frames": 16,
+          "patch_size": 16,
+          "tubelet_size": 2,
+          "dim": 384,
+          "depth": 12,
+          "heads": 6,
+          "drop_path": 0.1,
+          "lora_rank": 16,
+          "lora_alpha": 8.0,
+          "lora_dropout": 0.25,
+          "use_lora": true,
+          "grad_checkpointing": true
+        },
+        "retha": {
+          "layers": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "mode": "full",
+          "rho": 0.1,
+          "gamma": 0.1,
+          "kappa": 5,
+          "tube": "match",
+          "tube_radius": 1,
+          "tube_mu": 0.5,
+          "lam": 0.5,
+          "budget": "video",
+          "head_criterion": "margin_motion",
+          "alpha_layer": 8,
+          "alpha_init": 0.2,
+          "beta_init": 0.05,
+          "chunk": 8
+        },
+        "split_dir": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo",
+        "source_checkpoint": "/home/iec/disk2/TrongTV/ICCV/TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt"
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train": {
+            "mean_accuracy": 38.333335518836975,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 54.982322692871094,
+            "seconds": 5.335317685734481
+          },
+          "val": {
+            "mean_accuracy": 81.66667222976685,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 10.08663558959961,
+            "seconds": 5.0882446826435626
+          },
+          "lr": 0.001
+        }
+      ],
+      "evaluation": {
+        "repetitions": [
+          {
+            "mean_accuracy": 68.33333969116211,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 24.92277717590332,
+            "seconds": 4.353433580137789
+          }
+        ],
+        "mean_accuracy": 68.33333969116211,
+        "total_episodes": 1,
+        "source": {
+          "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+          "sha256": "228b4906e363d141bae2ea9d8edd3845b8002b07da2963c6da817bc6682f2f65",
+          "encoder_tensors": 160,
+          "ignored_keys": [
+            "head.bias",
+            "head.weight"
+          ]
+        },
+        "checkpoint": "/tmp/tamt_retha_real_smoke_rrg2xzf5/1shot/best_model.pt",
+        "checkpoint_sha256": "e6253c7069e75bf1098afb5929237f409fba219a817a035e9946468e84da723f",
+        "provenance": {
+          "torch": "2.11.0+cu128",
+          "numpy": "2.2.6",
+          "files": {
+            "TAMT_ReTHA/tamt_retha/__init__.py": "0ea1adc30af168072ca6daaec2945cc30012987cef2a15fe06ac1fc708c5bcef",
+            "TAMT_ReTHA/tamt_retha/config.py": "2ef96bdf9cc6a6a07317853650daa45133f2aba90b72c30e9339fc80c8d064b4",
+            "TAMT_ReTHA/tamt_retha/runner.py": "42d863afb4c02c6a5f8bde02d33bda24b2bc0401ee9ce09520c1cb79445f3db7",
+            "TAMT_ReTHA/tamt_retha/upstream.py": "8a78d31ff1cd389fd93ebf7e00e4e965c0eecc3a6d487877d5a1a6c5670de7c6",
+            "TAMT_ReTHA/tamt_retha/checkpoint_io.py": "2710d1c46b00d63f1db26fcb0a1b8dcdb0bd4ea4f20cc386bf3f5691deef685b",
+            "TAMT_ReTHA/tamt_retha/models/lora_qkv.py": "8dc0ca351b62a134573e3edc31d93c309e9fd4001205d21dd87e7abff8e399c3",
+            "TAMT_ReTHA/tamt_retha/models/__init__.py": "83d14a9900951d9e54ceb487750e0aec2ace8208154b1d4d6bd91718d86850b4",
+            "TAMT_ReTHA/tamt_retha/models/videomae.py": "dd3a9ef7715e8a44d6ba5bb71864af5643b82fd7ef5cb39219d7f5312e9ed96f",
+            "TAMT_ReTHA/tamt_retha/models/retha_tokens.py": "c6abf57f2b64d2a83ae11b8806063e60481907464daec45fadc2c402927e31a5",
+            "TAMT_ReTHA/tamt_retha/data/__init__.py": "2bed2702521c57f8d04c610bda25fd103f6d4f0cb37a3b5b2494760f15bb422d",
+            "TAMT_ReTHA/tamt_retha/data/frame_data.py": "3a123ba8566b7cbef005afcbe160657668c427aaf468dae22ac84449fe1be990",
+            "TAMT_ReTHA/tamt_retha/data/tamt_data.py": "e3644f166b433f40566709d95a73cb3703abd015c3702701baef3d5b0f083504",
+            "TAMT_ReTHA/tamt_retha/methods/__init__.py": "9cb78ab171fe5cce5a7766d47db348f973548cbc0fc1e7c3a90c97550deb04e3",
+            "TAMT_ReTHA/tamt_retha/methods/episodic_retha.py": "06d4a3135433804ae3b364be37b81667de346be3529260c0652b6c321eb0cb62",
+            "TAMT_ReTHA/tamt_retha/methods/tamt_baseline.py": "18048baf9bc3d5d67740c9aeab2c6f3f9ddcb2541cae044808d77e2926425a73",
+            "TAMT_ReTHA/train.py": "d4d9b33e4783c0e35514e5bb709e3d972851e455ea0b4f380963a183b7810cb4",
+            "TAMT_ReTHA/evaluate.py": "8f2e34ac5207cd83d9f89c42c71953a4a3b6a038928223b411d13e712ee1ea9d",
+            "TAMT/data/datamgr.py": "3757dca04fa3f84c582349a68e702adca9e2b72ee1f8a75a047edaca8e166b9c",
+            "TAMT/data/__init__.py": "c646f28f75ef98f99a1bb1fa291f29359fd99a519fd7939321bc7d53e67c3ec5",
+            "TAMT/data/volume_transforms.py": "a08ba6e014cf9d2ba3e9ac54538d586a6b94c9c1cbb344221e1d508f1092ea81",
+            "TAMT/data/functional.py": "f5656b83581538af329596284717d7e2e979cead5667959f4817f7f1f71fd08f",
+            "TAMT/data/transforms.py": "78f7668dbf1d61dde08cf46eee81ccfa855ab4de505abdd71afc289f8710b76d",
+            "TAMT/data/loader.py": "101a4bd4e2834b4a35dbb7f4aa38e753b9c1d85976d485100d9d56de781572e1",
+            "TAMT/data/video_transforms.py": "6a96a18e6ba4288bd5ca995b654a9b08f9151e0258224cff5e282df28e02fcaf",
+            "TAMT/data/random_erasing.py": "d4880548e6ffab2ab62b35ce188a6eac1bf68b650511707b1d7e63ad33cef5c4",
+            "TAMT/data/rand_augment.py": "ad2228aa6599bfcfc146cbc58d8d9f2a347371eb5dbd1ba9bbebda974e1d3125",
+            "TAMT/data/dataset.py": "50ec42e17665b522c8af428be6e8e1faee79f45c9ba6df6f335ab65f500192e2",
+            "TAMT/network/VideoMAE.py": "16e52d7ca0f3f3b4cc0c3dbf4d47ce8e76dae8fdad6c3f686cdbb9f09ba978e8",
+            "TAMT/methods/template.py": "306f42ec41fec493394afc562e467372a0a2aa67ce0406be1a88d15edcaa048a",
+            "TAMT/methods/meta_deepbdc.py": "d44e23e994dad19d9e54303b800700a32631ff37e0e86bac9521d7be09252851",
+            "TAMT/methods/tools/MPNCOV.py": "38c21a62284b48063d10d6f5622aa8d1c00c17485f36676d0d27ef21ca7f1afc",
+            "ReTHA/retha/retha.py": "8335232a6acb093f0a7bc5f58a98586e58912ce3ba14623b91196ea71b1f9548"
+          }
+        }
+      }
+    },
+    {
+      "shot": 5,
+      "config": {
+        "dataset": "hmdb51",
+        "shot": 5,
+        "ways": 5,
+        "query": 12,
+        "seed": 1,
+        "epochs": 1,
+        "train_episodes": 1,
+        "val_episodes": 1,
+        "test_episodes": 1,
+        "test_repeats": 1,
+        "lr": 0.001,
+        "weight_decay": 0.0005,
+        "scheduler_tmax": 80,
+        "eta_min": 1e-07,
+        "save_freq": 10,
+        "workers": 4,
+        "query_chunk": 4,
+        "amp": "none",
+        "mode": "full",
+        "path_map": [],
+        "data_format": "frames",
+        "frame_root": "/home/iec/disk2/TrongTV/ICCV/data/HMDB51",
+        "encoder": {
+          "image_size": 112,
+          "frames": 16,
+          "patch_size": 16,
+          "tubelet_size": 2,
+          "dim": 384,
+          "depth": 12,
+          "heads": 6,
+          "drop_path": 0.1,
+          "lora_rank": 16,
+          "lora_alpha": 8.0,
+          "lora_dropout": 0.25,
+          "use_lora": true,
+          "grad_checkpointing": true
+        },
+        "retha": {
+          "layers": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "mode": "full",
+          "rho": 0.1,
+          "gamma": 0.1,
+          "kappa": 5,
+          "tube": "match",
+          "tube_radius": 1,
+          "tube_mu": 0.5,
+          "lam": 0.5,
+          "budget": "video",
+          "head_criterion": "margin_motion",
+          "alpha_layer": 8,
+          "alpha_init": 0.2,
+          "beta_init": 0.05,
+          "chunk": 8
+        },
+        "split_dir": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo",
+        "source_checkpoint": "/home/iec/disk2/TrongTV/ICCV/TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt"
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train": {
+            "mean_accuracy": 66.66666865348816,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 43.331485748291016,
+            "seconds": 4.880314951296896
+          },
+          "val": {
+            "mean_accuracy": 85.00000238418579,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 20.276514053344727,
+            "seconds": 4.441499487031251
+          },
+          "lr": 0.001
+        }
+      ],
+      "evaluation": {
+        "repetitions": [
+          {
+            "mean_accuracy": 81.66667222976685,
+            "ci95": 0.0,
+            "episodes": 1,
+            "loss": 29.421085357666016,
+            "seconds": 7.080440724734217
+          }
+        ],
+        "mean_accuracy": 81.66667222976685,
+        "total_episodes": 1,
+        "source": {
+          "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+          "sha256": "228b4906e363d141bae2ea9d8edd3845b8002b07da2963c6da817bc6682f2f65",
+          "encoder_tensors": 160,
+          "ignored_keys": [
+            "head.bias",
+            "head.weight"
+          ]
+        },
+        "checkpoint": "/tmp/tamt_retha_real_smoke_rrg2xzf5/5shot/best_model.pt",
+        "checkpoint_sha256": "0ea7c63a8e665f651d6ae7a1f72308ea78e10f5c68f56621b68b455b9552daa0",
+        "provenance": {
+          "torch": "2.11.0+cu128",
+          "numpy": "2.2.6",
+          "files": {
+            "TAMT_ReTHA/tamt_retha/__init__.py": "0ea1adc30af168072ca6daaec2945cc30012987cef2a15fe06ac1fc708c5bcef",
+            "TAMT_ReTHA/tamt_retha/config.py": "2ef96bdf9cc6a6a07317853650daa45133f2aba90b72c30e9339fc80c8d064b4",
+            "TAMT_ReTHA/tamt_retha/runner.py": "42d863afb4c02c6a5f8bde02d33bda24b2bc0401ee9ce09520c1cb79445f3db7",
+            "TAMT_ReTHA/tamt_retha/upstream.py": "8a78d31ff1cd389fd93ebf7e00e4e965c0eecc3a6d487877d5a1a6c5670de7c6",
+            "TAMT_ReTHA/tamt_retha/checkpoint_io.py": "2710d1c46b00d63f1db26fcb0a1b8dcdb0bd4ea4f20cc386bf3f5691deef685b",
+            "TAMT_ReTHA/tamt_retha/models/lora_qkv.py": "8dc0ca351b62a134573e3edc31d93c309e9fd4001205d21dd87e7abff8e399c3",
+            "TAMT_ReTHA/tamt_retha/models/__init__.py": "83d14a9900951d9e54ceb487750e0aec2ace8208154b1d4d6bd91718d86850b4",
+            "TAMT_ReTHA/tamt_retha/models/videomae.py": "dd3a9ef7715e8a44d6ba5bb71864af5643b82fd7ef5cb39219d7f5312e9ed96f",
+            "TAMT_ReTHA/tamt_retha/models/retha_tokens.py": "c6abf57f2b64d2a83ae11b8806063e60481907464daec45fadc2c402927e31a5",
+            "TAMT_ReTHA/tamt_retha/data/__init__.py": "2bed2702521c57f8d04c610bda25fd103f6d4f0cb37a3b5b2494760f15bb422d",
+            "TAMT_ReTHA/tamt_retha/data/frame_data.py": "3a123ba8566b7cbef005afcbe160657668c427aaf468dae22ac84449fe1be990",
+            "TAMT_ReTHA/tamt_retha/data/tamt_data.py": "e3644f166b433f40566709d95a73cb3703abd015c3702701baef3d5b0f083504",
+            "TAMT_ReTHA/tamt_retha/methods/__init__.py": "9cb78ab171fe5cce5a7766d47db348f973548cbc0fc1e7c3a90c97550deb04e3",
+            "TAMT_ReTHA/tamt_retha/methods/episodic_retha.py": "06d4a3135433804ae3b364be37b81667de346be3529260c0652b6c321eb0cb62",
+            "TAMT_ReTHA/tamt_retha/methods/tamt_baseline.py": "18048baf9bc3d5d67740c9aeab2c6f3f9ddcb2541cae044808d77e2926425a73",
+            "TAMT_ReTHA/train.py": "d4d9b33e4783c0e35514e5bb709e3d972851e455ea0b4f380963a183b7810cb4",
+            "TAMT_ReTHA/evaluate.py": "8f2e34ac5207cd83d9f89c42c71953a4a3b6a038928223b411d13e712ee1ea9d",
+            "TAMT/data/datamgr.py": "3757dca04fa3f84c582349a68e702adca9e2b72ee1f8a75a047edaca8e166b9c",
+            "TAMT/data/__init__.py": "c646f28f75ef98f99a1bb1fa291f29359fd99a519fd7939321bc7d53e67c3ec5",
+            "TAMT/data/volume_transforms.py": "a08ba6e014cf9d2ba3e9ac54538d586a6b94c9c1cbb344221e1d508f1092ea81",
+            "TAMT/data/functional.py": "f5656b83581538af329596284717d7e2e979cead5667959f4817f7f1f71fd08f",
+            "TAMT/data/transforms.py": "78f7668dbf1d61dde08cf46eee81ccfa855ab4de505abdd71afc289f8710b76d",
+            "TAMT/data/loader.py": "101a4bd4e2834b4a35dbb7f4aa38e753b9c1d85976d485100d9d56de781572e1",
+            "TAMT/data/video_transforms.py": "6a96a18e6ba4288bd5ca995b654a9b08f9151e0258224cff5e282df28e02fcaf",
+            "TAMT/data/random_erasing.py": "d4880548e6ffab2ab62b35ce188a6eac1bf68b650511707b1d7e63ad33cef5c4",
+            "TAMT/data/rand_augment.py": "ad2228aa6599bfcfc146cbc58d8d9f2a347371eb5dbd1ba9bbebda974e1d3125",
+            "TAMT/data/dataset.py": "50ec42e17665b522c8af428be6e8e1faee79f45c9ba6df6f335ab65f500192e2",
+            "TAMT/network/VideoMAE.py": "16e52d7ca0f3f3b4cc0c3dbf4d47ce8e76dae8fdad6c3f686cdbb9f09ba978e8",
+            "TAMT/methods/template.py": "306f42ec41fec493394afc562e467372a0a2aa67ce0406be1a88d15edcaa048a",
+            "TAMT/methods/meta_deepbdc.py": "d44e23e994dad19d9e54303b800700a32631ff37e0e86bac9521d7be09252851",
+            "TAMT/methods/tools/MPNCOV.py": "38c21a62284b48063d10d6f5622aa8d1c00c17485f36676d0d27ef21ca7f1afc",
+            "ReTHA/retha/retha.py": "8335232a6acb093f0a7bc5f58a98586e58912ce3ba14623b91196ea71b1f9548"
+          }
+        }
+      }
+    }
+  ],
+  "temporary_checkpoints_removed": true
+}

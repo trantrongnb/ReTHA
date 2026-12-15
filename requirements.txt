@@ -1,0 +1,13 @@
+# Use a compatible environment; source TAMT's pip freeze is not installable requirements.
+torch>=2.6
+torchvision
+numpy
+pillow
+decord
+pandas
+opencv-python-headless
+pytest
+# Original TAMT baseline and source parity tests only:
+timm
+einops
+scikit-learn

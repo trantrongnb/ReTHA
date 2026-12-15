@@ -1,0 +1,10 @@
+{
+  "dataset": "SSv2Full",
+  "split_dir": "../../TAMT/filelist/SSv2Full",
+  "source_checkpoint": "../../TAMT/checkpoints/pretrained/112112vit-s-140epoch.pt",
+  "path_map": [],
+  "epochs": 30, "train_episodes": 600, "val_episodes": 300,
+  "test_episodes": 1000, "test_repeats": 5,
+  "query": 12, "lr": 0.0005,
+  "encoder": {"grad_checkpointing": true}
+}

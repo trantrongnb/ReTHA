@@ -1,0 +1,33 @@
+{
+  "frame_root": "/home/iec/disk2/TrongTV/ICCV/data/HMDB51",
+  "raw_video_mapping_ready": false,
+  "splits": {
+    "base": {
+      "expected_video_ids": 4280,
+      "matching_frame_dirs": 4280,
+      "matching_avi_files": 0,
+      "frames": 82308,
+      "clips_under_16_frames": 1501,
+      "min_frames": 5
+    },
+    "val": {
+      "expected_video_ids": 1194,
+      "matching_frame_dirs": 1194,
+      "matching_avi_files": 0,
+      "frames": 22335,
+      "clips_under_16_frames": 437,
+      "min_frames": 4
+    },
+    "novel": {
+      "expected_video_ids": 1292,
+      "matching_frame_dirs": 1292,
+      "matching_avi_files": 0,
+      "frames": 24450,
+      "clips_under_16_frames": 560,
+      "min_frames": 5
+    }
+  },
+  "archive_checked": "/home/iec/disk2/TrongTV/cvpr/data/hmdb51.zip",
+  "archive_content": "129093 JPG files; no AVI/MP4/RAR",
+  "note": "Frame IDs match TAMT splits; temporal sampling equivalence to raw videos is not established. Original config and loader unchanged."
+}

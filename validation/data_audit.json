@@ -1,0 +1,132 @@
+{
+  "diving48": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/base.json",
+      "sha256": "ac7c9a9a154a7719c596a126729ce4ea3327d71313cc8f202634a18f10767a92",
+      "classes": 36,
+      "videos": 13478,
+      "min_videos_per_class": 50,
+      "missing_files": 13478
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/val.json",
+      "sha256": "cf3d3a4ba03f73f0a6416237fbeecabb698ffde589f935bbe02203d0a284bae6",
+      "classes": 6,
+      "videos": 1632,
+      "min_videos_per_class": 67,
+      "missing_files": 1632
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/diving48/novel.json",
+      "sha256": "e14bf4e98d41ff3d11934d00235bb3b94b2a5e039453eecaf8acd5608207a08f",
+      "classes": 6,
+      "videos": 2929,
+      "min_videos_per_class": 65,
+      "missing_files": 2929
+    }
+  },
+  "hmdb51": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/base.json",
+      "sha256": "d8d9658270bea073371f764cbaadbf6ba12eaad5db864f94f373ef89d650d96c",
+      "classes": 31,
+      "videos": 4280,
+      "min_videos_per_class": 102,
+      "missing_files": 4280
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/val.json",
+      "sha256": "382c0a60ac11bbb5c20085a211a5415690f53a15f25754a6bf0235dcde9a70f3",
+      "classes": 10,
+      "videos": 1194,
+      "min_videos_per_class": 102,
+      "missing_files": 1194
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/hmdb51-molo/novel.json",
+      "sha256": "aa9bdacad8e3d87754f0e3f2d546fd6a85318e6f9ab2acb0bcc00acedbac015d",
+      "classes": 10,
+      "videos": 1292,
+      "min_videos_per_class": 103,
+      "missing_files": 1292
+    }
+  },
+  "Rareact2": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/rareact_cut/base.json",
+      "sha256": "65e79efd25ae4bb0d25b145cada5fdb549f9bd71f472e95fdec4c8abf0cfc2a2",
+      "classes": 48,
+      "videos": 3897,
+      "min_videos_per_class": 50,
+      "missing_files": 3897
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/rareact_cut/val.json",
+      "sha256": "9fd17ffb9b330704484ed941ab489607c2ebd6f824ca27a6a1a48a98f169a848",
+      "classes": 8,
+      "videos": 638,
+      "min_videos_per_class": 50,
+      "missing_files": 638
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/rareact_cut/novel.json",
+      "sha256": "ff9ee0381fdbef277f3cce3b755e593df8f8f084ccd8839350a6783c338a33ee",
+      "classes": 8,
+      "videos": 608,
+      "min_videos_per_class": 57,
+      "missing_files": 608
+    }
+  },
+  "SSv2Full": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/SSv2Full/base.json",
+      "sha256": "835338b60595b78eff98c4bd5fc749512b3d7311c6755d2f018cf73c2e675469",
+      "classes": 64,
+      "videos": 67013,
+      "min_videos_per_class": 156,
+      "missing_files": 67013
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/SSv2Full/val.json",
+      "sha256": "eac4d2e16bc36e2005533c19b79691a237d2c9f7649c370d3939d47a47698f4b",
+      "classes": 12,
+      "videos": 1926,
+      "min_videos_per_class": 56,
+      "missing_files": 1926
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/SSv2Full/novel.json",
+      "sha256": "bd32d9742fcc6e66aa725fbbc858b205f1cae703ec4f32fcb49c20898b73a027",
+      "classes": 24,
+      "videos": 2857,
+      "min_videos_per_class": 17,
+      "missing_files": 2857
+    }
+  },
+  "ucf101": {
+    "base": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/ucf101-molo/base.json",
+      "sha256": "1f9d90a46712e059b63d444f40bc651daa7071e5c5e696d73d286f4f884555d6",
+      "classes": 70,
+      "videos": 9154,
+      "min_videos_per_class": 100,
+      "missing_files": 9154
+    },
+    "val": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/ucf101-molo/val.json",
+      "sha256": "f6c51ca8c3fdfa44ed1a7dbe73486e32d43e70ac32a2e324fcea9cf971f55f67",
+      "classes": 10,
+      "videos": 1421,
+      "min_videos_per_class": 114,
+      "missing_files": 1421
+    },
+    "novel": {
+      "path": "/home/iec/disk2/TrongTV/ICCV/TAMT/filelist/ucf101-molo/novel.json",
+      "sha256": "8d8658e26af6851a404d86fdcedc87fdb58b9c8b55bd549ae4432518be50075e",
+      "classes": 21,
+      "videos": 2745,
+      "min_videos_per_class": 109,
+      "missing_files": 2745
+    }
+  }
+}
